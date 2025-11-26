@@ -1,0 +1,16 @@
+{
+  "name": "Attendant",
+  "type": "object",
+  "properties": {
+    "email": { "type": "string", "format": "email" },
+    "full_name": { "type": "string" },
+    "phone": { "type": "string" },
+    "specialties": { "type": "array", "items": { "type": "string", "enum": ["medical", "psychological", "security", "social", "general"] } },
+    "is_available": { "type": "boolean", "default": true },
+    "current_cases": { "type": "number", "default": 0 },
+    "max_cases": { "type": "number", "default": 10 },
+    "total_resolved": { "type": "number", "default": 0 },
+    "average_rating": { "type": "number" }
+  },
+  "required": ["email", "full_name"]
+}

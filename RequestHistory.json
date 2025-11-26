@@ -1,0 +1,13 @@
+{
+  "name": "RequestHistory",
+  "type": "object",
+  "properties": {
+    "request_id": { "type": "string" },
+    "action_type": { "type": "string", "enum": ["created", "status_changed", "assigned", "note_added", "resolved", "cancelled"] },
+    "old_value": { "type": "string" },
+    "new_value": { "type": "string" },
+    "notes": { "type": "string" },
+    "performed_by": { "type": "string" }
+  },
+  "required": ["request_id", "action_type"]
+}

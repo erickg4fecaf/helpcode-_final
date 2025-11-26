@@ -1,0 +1,25 @@
+{
+  "name": "SupportRequest",
+  "type": "object", 
+  "properties": {
+    "support_type": { "type": "string", "enum": ["medical", "psychological", "security", "social", "other"] },
+    "requester_name": { "type": "string" },
+    "requester_phone": { "type": "string" },
+    "requester_email": { "type": "string" },
+    "location_text": { "type": "string" },
+    "location_gps": { "type": "string" },
+    "location_address": { "type": "string" },
+    "has_disability": { "type": "boolean" },
+    "disability_type": { "type": "string", "enum": ["mobility", "visual", "hearing", "speech", "cognitive", "multiple"] },
+    "urgency_level": { "type": "string", "enum": ["low", "medium", "high", "critical"], "default": "medium" },
+    "priority_score": { "type": "number", "default": 50 },
+    "description": { "type": "string" },
+    "audio_url": { "type": "string" },
+    "attachments": { "type": "array", "items": { "type": "string" } },
+    "status": { "type": "string", "enum": ["pending", "in_progress", "resolved", "cancelled"], "default": "pending" },
+    "assigned_to": { "type": "string" },
+    "response_notes": { "type": "string" },
+    "satisfaction_rating": { "type": "number", "minimum": 1, "maximum": 5 }
+  },
+  "required": ["support_type", "requester_name", "requester_phone"]
+}

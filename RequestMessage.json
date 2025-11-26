@@ -1,0 +1,13 @@
+{
+  "name": "RequestMessage",
+  "type": "object",
+  "properties": {
+    "request_id": { "type": "string" },
+    "sender_name": { "type": "string" },
+    "sender_email": { "type": "string" },
+    "message": { "type": "string" },
+    "message_type": { "type": "string", "enum": ["comment", "status_update", "internal_note"], "default": "comment" },
+    "attachments": { "type": "array", "items": { "type": "string" } }
+  },
+  "required": ["request_id", "message"]
+}

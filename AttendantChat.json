@@ -1,0 +1,12 @@
+{
+  "name": "AttendantChat",
+  "type": "object",
+  "properties": {
+    "sender_email": { "type": "string" },
+    "sender_name": { "type": "string" },
+    "recipient_email": { "type": "string" },
+    "message": { "type": "string" },
+    "is_general": { "type": "boolean", "default": true }
+  },
+  "required": ["sender_email", "message"]
+}
